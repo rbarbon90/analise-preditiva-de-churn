@@ -1,0 +1,16 @@
+.git
+.agents
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+.mypy_cache
+data/raw/*.xlsx
+data/raw/*.zip
+data/interim/*.csv
+data/processed/*.csv
+models/*.joblib
+reports/*.json
+reports/*.csv
+reports/figures/*
+notebooks/.ipynb_checkpoints

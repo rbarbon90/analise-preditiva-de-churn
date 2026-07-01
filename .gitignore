@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.agents/
+
+# Project data and generated artifacts
+data/**/*.csv
+data/**/*.xlsx
+data/**/*.zip
+data/**/*.parquet
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+models/**/*.joblib
+models/**/*.pkl
+reports/*.json
+reports/*.csv
+reports/figures/*
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!reports/figures/.gitkeep
